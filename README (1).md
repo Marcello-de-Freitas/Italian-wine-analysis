@@ -67,7 +67,7 @@ I would standardise prices to a 750 ml bottle and use the median price per grape
 
 Includes the Power BI report (`.pbix`) and a PDF walkthrough.
 
-[View the full portfolio (PDF)](portfolio.pdf)
+[View the full portfolio (PDF)](Slurpini-portfolio.pdf)
 
 ![Overview](01-overview.png)
 ![Data preparation](02-data-preparation.png)
